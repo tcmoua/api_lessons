@@ -23,5 +23,5 @@ pip install -r requirements.txt
 
 ```cmd
 python api_basics.py
-pytest api_basics_pytest.py -v
+pytest test_api_basics.py -v
 ```
