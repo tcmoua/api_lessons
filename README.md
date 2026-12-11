@@ -9,7 +9,7 @@ API. Companion repo to `selenium_lessons` and `playwright_lessons`.
 - Response shape validation (keys, types)
 - Query parameters and JSON request bodies
 - Negative tests (error paths)
-- Plain-script style (`api_basics.py`) and pytest style (`api_basics_pytest.py`)
+- Plain-script style (`api_basics.py`) and pytest style (`test_api_basics.py`)
 
 ## Setup
 

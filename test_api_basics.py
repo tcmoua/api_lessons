@@ -1,6 +1,6 @@
 """Same suite as api_basics.py, run with pytest.
 
-Run: pytest api_basics_pytest.py -v
+Run: pytest test_api_basics.py -v
 """
 
 import pytest
